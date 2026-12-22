@@ -1,0 +1,61 @@
+Car_Name,Year,Fuel_Type,actual_selling_price_lakhs,predicted_selling_price_lakhs,error_lakhs
+ertiga,2016,Diesel,7.75,8.403,-0.653
+i20,2017,Petrol,7.9,7.128,0.772
+verna,2012,Diesel,4.95,5.11,-0.16
+city,2013,Petrol,5.0,5.1,-0.1
+corolla altis,2013,Petrol,7.05,6.817,0.233
+camry,2006,Petrol,2.5,9.704,-7.204
+Royal Enfield Thunder 350,2011,Petrol,1.05,0.958,0.092
+wagon r,2013,Petrol,2.9,2.499,0.401
+Bajaj Pulsar 150,2015,Petrol,0.65,0.669,-0.019
+Honda Activa 4G,2017,Petrol,0.48,0.564,-0.084
+dzire,2015,Petrol,4.65,4.361,0.289
+city,2017,Diesel,11.5,9.726,1.774
+sx4,2003,Petrol,2.25,2.107,0.143
+Bajaj Pulsar 135 LS,2014,Petrol,0.4,0.518,-0.118
+Bajaj Avenger 150,2016,Petrol,0.75,0.694,0.056
+fortuner,2012,Diesel,14.5,15.833,-1.333
+i20,2011,Petrol,2.9,3.536,-0.636
+fortuner,2014,Diesel,18.75,20.554,-1.804
+ignis,2017,Petrol,4.9,5.15,-0.25
+verna,2017,Petrol,9.25,8.435,0.815
+sx4,2011,Petrol,4.4,3.186,1.214
+xcent,2017,Petrol,5.75,5.027,0.723
+verna,2012,Petrol,4.5,4.735,-0.235
+Royal Enfield Classic 500,2009,Petrol,0.9,0.683,0.217
+i20,2016,Petrol,6.25,4.977,1.273
+sx4,2010,Petrol,2.65,2.695,-0.045
+i20,2013,Petrol,4.5,4.029,0.471
+grand i10,2017,Petrol,5.25,4.967,0.283
+Bajaj Discover 125,2012,Petrol,0.2,0.297,-0.097
+Bajaj Avenger 220,2017,Petrol,0.75,0.776,-0.026
+Bajaj Pulsar  NS 200,2014,Petrol,0.6,0.643,-0.043
+Honda Activa 4G,2017,Petrol,0.45,0.564,-0.114
+i20,2014,Diesel,6.0,4.03,1.97
+KTM RC200,2017,Petrol,1.65,1.38,0.27
+innova,2005,Diesel,3.49,6.378,-2.888
+city,2015,Diesel,8.55,11.115,-2.565
+Hero Passion X pro,2016,Petrol,0.5,0.469,0.031
+Yamaha FZ S V 2.0,2015,Petrol,0.55,0.555,-0.005
+Hero Honda CBZ extreme,2011,Petrol,0.38,0.236,0.144
+i20,2012,Diesel,3.1,3.964,-0.864
+ciaz,2015,Diesel,7.45,7.084,0.366
+jazz,2016,Petrol,7.4,7.327,0.073
+ciaz,2015,Petrol,7.5,7.653,-0.153
+fortuner,2012,Diesel,14.9,15.323,-0.423
+Yamaha FZ S V 2.0,2015,Petrol,0.48,0.635,-0.155
+amaze,2014,Petrol,3.9,3.916,-0.016
+alto k10,2010,Petrol,1.95,2.176,-0.226
+Bajaj Pulsar RS200,2016,Petrol,1.05,0.926,0.124
+brio,2015,Petrol,4.0,4.496,-0.496
+Bajaj Avenger Street 220,2011,Petrol,0.45,0.424,0.026
+jazz,2016,Petrol,6.4,7.196,-0.796
+swift,2011,Petrol,3.0,3.287,-0.287
+Activa 3g,2016,Petrol,0.45,0.547,-0.097
+Hero Glamour,2013,Petrol,0.25,0.365,-0.115
+sx4,2011,CNG,2.95,3.169,-0.219
+amaze,2015,Petrol,5.75,4.228,1.522
+etios gd,2015,Diesel,4.75,6.133,-1.383
+Honda Karizma,2010,Petrol,0.31,0.211,0.099
+brio,2015,Petrol,5.4,4.773,0.627
+i20,2010,Diesel,3.25,2.993,0.257

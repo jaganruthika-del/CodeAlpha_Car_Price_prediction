@@ -1,0 +1,48 @@
+{
+  "task": "Car Price Prediction with Machine Learning",
+  "dataset": "car data.csv (Kaggle dataset linked in the CodeAlpha task document)",
+  "dataset_rows": 299,
+  "target": "Selling_Price (lakhs of rupees)",
+  "numeric_features": [
+    "Year",
+    "Car_Age",
+    "Present_Price",
+    "Driven_kms",
+    "Log_Driven_kms",
+    "Owner"
+  ],
+  "categorical_features": [
+    "Car_Name",
+    "Fuel_Type",
+    "Selling_type",
+    "Transmission"
+  ],
+  "engineered_features": [
+    "Car_Age",
+    "Log_Driven_kms"
+  ],
+  "cross_validation_r2": {
+    "Ridge Regression": 0.8436,
+    "K-Nearest Neighbours": 0.8931,
+    "Random Forest": 0.8872,
+    "Extra Trees": 0.8445,
+    "Gradient Boosting": 0.9053
+  },
+  "best_model": "Gradient Boosting",
+  "test_r2": 0.8973,
+  "test_mae_lakhs": 0.631,
+  "test_rmse_lakhs": 1.241,
+  "feature_importance": {
+    "Present_Price": 2.2049,
+    "Car_Age": 0.1101,
+    "Year": 0.1009,
+    "Log_Driven_kms": 0.0491,
+    "Selling_type": 0.0074,
+    "Driven_kms": 0.0067,
+    "Transmission": 0.0036,
+    "Owner": 0.0,
+    "Car_Name": -0.0035,
+    "Fuel_Type": -0.0043
+  },
+  "example_prediction_lakhs": 7.262
+}
